@@ -1,0 +1,123 @@
+
+:root {
+    --bg-color: #f8fafc;
+    --primary: #6366f1;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0
+}
+
+
+@keyframes fadeInPage {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+body {
+    background-color: var(--bg-color) !important;
+    color: var(--text-main);
+    font-family: 'Inter', -apple-system, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    animation: fadeInPage 0.8s ease-out forwards;
+    
+}
+
+
+.actions {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+}
+
+.inline {
+    display: inline-block;
+}
+
+
+.feature.col {
+    border: none !important;
+    border-radius: 20px;
+    padding: 30px !important;
+    outline: 1px solid var(--border-color) !important;
+    outline-offset: -12px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+}
+
+.feature.col > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+
+#hero-img {
+    border-radius: 10px;
+}
+
+.nav-item {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.my-navbar {
+    background-color: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.edit-form input {
+    border: 2px solid rgb(229, 226, 226);
+    border-radius: 10px;
+    padding: 12px;
+    transition: border-color 0.3s ease;
+}
+
+.edit-form input:focus {
+    border-color: #6366F1;
+}
+
+.edit-form label {
+    font-weight: 600;
+    color: black;
+    margin-bottom: 8px;
+}
+
+
+#add-book {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+
+h2 {
+    font-size: 2.5rem;
+    color : var(--text-main)
+}
+
+.btn-info {
+    background-color: var(--primary) !important;
+    border: none !important;
+    color: white !important;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
